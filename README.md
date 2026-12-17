@@ -1,4 +1,4 @@
-# 🧭 MPU6050 + Servo + SD Kart (Arduino)
+<p align="center"><img src="assets/banner.svg" alt="MPU6050 + Servo + SD Kart (Arduino)" width="100%"></p>
 
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![Wokwi](https://img.shields.io/badge/Wokwi-Simülasyon-blueviolet?style=flat-square)
